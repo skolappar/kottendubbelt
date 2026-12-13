@@ -176,7 +176,7 @@
         vb: [620, 1160], liggande: false,
         kort: { w: 560, h: 290, x: 310, ys: [200, 508, 816] },
         r: 24, högY: 118, siffraY: -20,
-        kotten: { x: 110, y: 96, s: 118 }, basHög: { x: 330, y: 96, r: 19 },
+        kotten: { x: 110, y: 96, s: 100 }, basHög: { x: 330, y: 96, r: 19 },
         chip: { x: 520, y: 96 }
       };
     }
@@ -184,7 +184,7 @@
       vb: [900, 440], liggande: true,
       kort: { w: 252, h: 258, x: 168, ys: [176, 176, 176] },
       r: 20, högY: 118, siffraY: -18,
-      kotten: { x: 62, y: 88, s: 96 }, basHög: { x: 350, y: 88, r: 18 },
+      kotten: { x: 62, y: 88, s: 72 }, basHög: { x: 350, y: 88, r: 18 },
       chip: { x: 720, y: 88 }
     };
   }
